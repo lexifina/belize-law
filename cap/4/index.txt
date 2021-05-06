@@ -117,6 +117,7 @@ title.md
 110D.md
 110E.md
 110F.md
+110G.md
 111.md
 112.md
 113.md
