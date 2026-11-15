@@ -24,7 +24,8 @@ The text is in English, as the Ministry's PDFs print it. Statutory instruments p
 
 - **[Ask Claude about Belizean law](https://global-law.lexifina.com/v1/try_claude?country=belize)**: opens Claude with a first question ready.
 - **[Ask ChatGPT](https://global-law.lexifina.com/v1/try_chatgpt?country=belize)**: the same question in ChatGPT.
-- **[Call the API in your browser](https://global-law.lexifina.com/v1/search_law?query=annual+holiday&jurisdictions=belize)**: a search of Belizean law for "annual holiday", returned as JSON. See the [documentation here](https://lexifina.com/api/global-law).
+- **[Search Belizean law on our site](https://lexifina.com/law?country=belize&q=annual+holiday)**: a search for "annual holiday", with each provision's text and its versions, no account needed.
+- **[Developer REST API](https://global-law.lexifina.com/v1/search_law?query=annual+holiday&jurisdiction=belize)**: the same search as JSON, with no key. See the [documentation here](https://lexifina.com/api/global-law).
 
 Both assistants read the record through the free Global law connector (MCP, `https://global-law.lexifina.com/mcp`); the first time, the chat gives you the link that adds it. Ask in English.
 
