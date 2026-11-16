@@ -1,5 +1,9 @@
 # Belize: law history in git
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="data/effort-dark.svg">
+<img alt="Belizean law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
+</picture>
 
 The law of Belize as a git history: one file per section or schedule, one commit per law, and the law itself as the commit's author. The Attorney General's Ministry publishes one consolidation, the Revised Edition 2020, showing the law as at 31 December 2020, so each Chapter is a single commit with that text; the Acts of 2021 to 2026 and the statutory instruments of 2020 to 2026 are commits of their own, dated by assent or Gazette, kept as made and not applied to the laws they amend. `git log` lists the laws since 2020 that name a Chapter; the margin notes in each file name the laws behind a section up to 2020.
 
