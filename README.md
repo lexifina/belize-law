@@ -58,6 +58,7 @@ The Chapters and subsidiary instruments are credited to the publisher, `Laws of 
 - `tools/build/check_words.py` compares the letters and digits of every law, read from its PDF by a separate extractor that shares no code with the parser, with the files in git.
 - Every commit's trailers parse, and there are no merges and no dates that go backwards or after the build date.
 - The build is deterministic: two builds from the same PDFs gave the same HEAD. [`data/source-sha256.tsv`](data/source-sha256.tsv) holds the sha256 of every PDF it read, and [`REPRODUCE.md`](REPRODUCE.md) the steps and checks.
+- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
@@ -78,6 +79,10 @@ The Chapters and subsidiary instruments are credited to the publisher, `Laws of 
 See [`LICENSE`](LICENSE). The Laws of Belize site states no licence ("All Rights Reserved"), and the Copyright Act (Chapter 252) excludes no legislation and gives the State copyright in works made under the Government's direction or control (s. 25(4)), so no legal basis for republishing the texts was found ([`SOURCES.md`](SOURCES.md)). Lexifina's own contributions (tools, file arrangement, commit messages) are CC0 1.0.
 
 No AI model wrote or changed legal text, and none runs in the build or the checks; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
+
+## Visualisations
+
+- [visualisations/](visualisations/): charts drawn from this repository. Not drawn yet.
 
 ## More
 
